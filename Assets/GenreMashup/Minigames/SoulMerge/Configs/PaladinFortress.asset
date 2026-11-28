@@ -1,0 +1,393 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de66d6da1d78c4de58c015becda60c6a, type: 3}
+  m_Name: PaladinFortress
+  m_EditorClassIdentifier: GenreMashup.SoulMerge::GenreMashup.SoulMerge.SoulLevel
+  Id: paladin-fortress
+  Title: "\u041A\u0440\u0435\u043F\u043E\u0441\u0442\u044C \u043F\u0430\u043B\u0430\u0434\u0438\u043D\u0430"
+  Description: "\u041F\u0435\u0440\u0435\u0436\u0438\u0432\u0438\u0442\u0435 \u0447\u0435\u0442\u044B\u0440\u0435
+    \u0432\u043E\u043B\u043D\u044B. \u041D\u0430 \u043F\u043E\u043B\u043E\u0432\u0438\u043D\u0435
+    \u0437\u0434\u043E\u0440\u043E\u0432\u044C\u044F \u043F\u0430\u043B\u0430\u0434\u0438\u043D
+    \u0443\u0441\u043A\u043E\u0440\u044F\u0435\u0442 \u0430\u0442\u0430\u043A\u0438
+    \u0438 \u043F\u0440\u043E\u043A\u043B\u044F\u0442\u0438\u044F."
+  Reward: 100
+  TrialGoal: "\u041F\u0435\u0440\u0435\u0445\u0432\u0430\u0442\u0438\u0442\u044C
+    \u0442\u0440\u0438 \u0443\u0434\u0430\u0440\u0430 \u0431\u0440\u043E\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u043C
+    \u0441\u043A\u0435\u043B\u0435\u0442\u043E\u043C"
+  TrialReward: "\u0411\u0430\u0433\u0440\u043E\u0432\u0430\u044F \u0441\u0442\u0440\u0430\u0436\u0430"
+  TrialTint: {r: 1, g: 0.42, b: 0.49, a: 1}
+  Health: 28
+  StartingEnergy: 8
+  EnergyDivisor: 2
+  ChanceOfFour: 0.1
+  TeachFirstSummon: 0
+  OpeningTiles: 00000000040000000400000000000000020000000000000000000000020000000000000008000000000000000000000000000000000000000000000000000000
+  OpeningCurseCell: 0
+  OpeningCurseSeconds: 0
+  Backdrop: {fileID: -947418409568089210, guid: 8c25999a262574e9ba0e118ad96f406c, type: 3}
+  OpeningSeconds: 4
+  WaveBreak: 4
+  CurseSeconds: 7
+  DeadlockGrace: 2
+  VitalityBonus: 4
+  PowerBonus: 1
+  TwoStars: 0.35
+  ThreeStars: 0.7
+  TrialRule: 5
+  TrialTarget: 3
+  Summons:
+  - Tile: 4
+    Cost: 2
+    Fighter:
+      Title: "\u0421\u043A\u0435\u043B\u0435\u0442"
+      Role: 0
+      Health: 12
+      Damage: 3
+      Speed: 0.13
+      Interval: 0.9
+      Range: 0.075
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: 4354231566380549168, guid: ac071381adac84461929da373083ac55, type: 3}
+      VisualPrefab: {fileID: 4204277139529658089, guid: c52df95cc1e0b40e7b790aac8e456421, type: 3}
+  - Tile: 8
+    Cost: 4
+    Fighter:
+      Title: "\u0421\u043A\u0435\u043B\u0435\u0442-\u043C\u0435\u0447\u043D\u0438\u043A"
+      Role: 1
+      Health: 21
+      Damage: 5
+      Speed: 0.13
+      Interval: 0.8
+      Range: 0.075
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: 3613407544420638092, guid: 225825eee316d42c0a7da6c7f2ae0733, type: 3}
+      VisualPrefab: {fileID: 0}
+  - Tile: 16
+    Cost: 8
+    Fighter:
+      Title: "\u0421\u043A\u0435\u043B\u0435\u0442-\u043B\u0443\u0447\u043D\u0438\u043A"
+      Role: 2
+      Health: 24
+      Damage: 6
+      Speed: 0.13
+      Interval: 1
+      Range: 0.27
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -7132172409892320828, guid: a2e3ae96330ea4d48a90d8aeabb20308, type: 3}
+      VisualPrefab: {fileID: 0}
+  - Tile: 32
+    Cost: 15
+    Fighter:
+      Title: "\u0411\u0440\u043E\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439
+        \u0441\u043A\u0435\u043B\u0435\u0442"
+      Role: 3
+      Health: 41
+      Damage: 8
+      Speed: 0.13
+      Interval: 0.85
+      Range: 0.075
+      Armor: 2
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -2983859526260773085, guid: b863e9ce98ca64b089799bff113ba527, type: 3}
+      VisualPrefab: {fileID: 0}
+  - Tile: 64
+    Cost: 27
+    Fighter:
+      Title: "\u041D\u0435\u043A\u0440\u043E\u0433\u043E\u043B\u0435\u043C"
+      Role: 0
+      Health: 65
+      Damage: 12
+      Speed: 0.13
+      Interval: 1
+      Range: 0.075
+      Armor: 3
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 1
+      Sprite: {fileID: 2666165527197792920, guid: 1cd3eca13aecf4c8b928a6d86bd2a0a7, type: 3}
+      VisualPrefab: {fileID: 0}
+  - Tile: 128
+    Cost: 52
+    Fighter:
+      Title: "\u041B\u0438\u0447"
+      Role: 0
+      Health: 80
+      Damage: 17
+      Speed: 0.13
+      Interval: 0.9
+      Range: 0.29
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 1
+      Sprite: {fileID: -2858330702786226967, guid: c1008a739b1064ebeaa56cc26465bd08, type: 3}
+      VisualPrefab: {fileID: 0}
+  - Tile: 256
+    Cost: 99
+    Fighter:
+      Title: "\u0420\u044B\u0446\u0430\u0440\u044C \u0441\u043C\u0435\u0440\u0442\u0438"
+      Role: 0
+      Health: 130
+      Damage: 26
+      Speed: 0.13
+      Interval: 0.8
+      Range: 0.075
+      Armor: 4
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -8185484998265166673, guid: e9095ad364cd1421d98caacfa9c410d8, type: 3}
+      VisualPrefab: {fileID: 0}
+  - Tile: 512
+    Cost: 190
+    Fighter:
+      Title: "\u041A\u043E\u0441\u0442\u044F\u043D\u043E\u0439 \u0434\u0440\u0430\u043A\u043E\u043D"
+      Role: 0
+      Health: 172
+      Damage: 34
+      Speed: 0.13
+      Interval: 0.9
+      Range: 0.22
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 1
+      Sprite: {fileID: 9180662129943276824, guid: bcdb697cb6a034ad0b9eb9683528bd5e, type: 3}
+      VisualPrefab: {fileID: 0}
+  - Tile: 1024
+    Cost: 360
+    Fighter:
+      Title: "\u0410\u0440\u0445\u0438\u043B\u0438\u0447"
+      Role: 0
+      Health: 224
+      Damage: 45
+      Speed: 0.13
+      Interval: 0.75
+      Range: 0.34
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 1
+      Sprite: {fileID: -171321869883087574, guid: b15858031691d4d61a00da9d91f7e2bf, type: 3}
+      VisualPrefab: {fileID: 0}
+  - Tile: 2048
+    Cost: 710
+    Fighter:
+      Title: "\u0412\u043B\u0430\u0434\u044B\u043A\u0430 \u043C\u0451\u0440\u0442\u0432\u044B\u0445"
+      Role: 0
+      Health: 330
+      Damage: 72
+      Speed: 0.13
+      Interval: 0.7
+      Range: 0.3
+      Armor: 5
+      CurseInterval: 0
+      EnergyOnDeath: 0
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 1
+      Sprite: {fileID: -7641483437613328967, guid: f385e737b49ac49628a7a22cc792dd9e, type: 3}
+      VisualPrefab: {fileID: 0}
+  Waves:
+  - Title: "\u0414\u043E\u0437\u043E\u0440 \u0443 \u0432\u043E\u0440\u043E\u0442"
+    Enemies:
+    - Title: "\u041A\u0440\u0435\u043F\u043E\u0441\u0442\u043D\u043E\u0439 \u0441\u0442\u0440\u0430\u0436"
+      Role: 0
+      Health: 22
+      Damage: 4
+      Speed: 0.105
+      Interval: 1.05
+      Range: 0.065
+      Armor: 1
+      CurseInterval: 0
+      EnergyOnDeath: 4
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -3085747607584028519, guid: f81b10c18b06147ebb0b4483e39902c8, type: 3}
+      VisualPrefab: {fileID: 4702540767463934453, guid: b083de950560d4965948c6d5977e0018, type: 3}
+    - Title: "\u0410\u0440\u0431\u0430\u043B\u0435\u0442\u0447\u0438\u043A"
+      Role: 0
+      Health: 17
+      Damage: 3
+      Speed: 0.08
+      Interval: 1.05
+      Range: 0.22
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 4
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -3085747607584028519, guid: f81b10c18b06147ebb0b4483e39902c8, type: 3}
+      VisualPrefab: {fileID: 4702540767463934453, guid: b083de950560d4965948c6d5977e0018, type: 3}
+  - Title: "\u041E\u0431\u0435\u0442 \u0433\u0430\u0440\u043D\u0438\u0437\u043E\u043D\u0430"
+    Enemies:
+    - Title: "\u0416\u0440\u0435\u0446 \u0433\u0430\u0440\u043D\u0438\u0437\u043E\u043D\u0430"
+      Role: 0
+      Health: 24
+      Damage: 3
+      Speed: 0.076
+      Interval: 1.05
+      Range: 0.2
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 5
+      SummonSurcharge: 2
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -8594515011827703002, guid: a0891818ba40843dfb21b6b17f5f0d1a, type: 3}
+      VisualPrefab: {fileID: 4168630963139344492, guid: 3475f49b910bb4f05845d65f0c72821c, type: 3}
+    - Title: "\u0422\u044F\u0436\u0451\u043B\u044B\u0439 \u0441\u0442\u0440\u0430\u0436"
+      Role: 0
+      Health: 26
+      Damage: 4
+      Speed: 0.096
+      Interval: 1.05
+      Range: 0.065
+      Armor: 1
+      CurseInterval: 0
+      EnergyOnDeath: 5
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -3085747607584028519, guid: f81b10c18b06147ebb0b4483e39902c8, type: 3}
+      VisualPrefab: {fileID: 4702540767463934453, guid: b083de950560d4965948c6d5977e0018, type: 3}
+  - Title: "\u041F\u0440\u043E\u043A\u043B\u044F\u0442\u044B\u0435 \u0432\u0440\u0430\u0442\u0430"
+    Enemies:
+    - Title: "\u041F\u0440\u043E\u043A\u043B\u0438\u043D\u0430\u0442\u0435\u043B\u044C
+        \u0432\u0440\u0430\u0442"
+      Role: 0
+      Health: 26
+      Damage: 3
+      Speed: 0.08
+      Interval: 1.05
+      Range: 0.17
+      Armor: 0
+      CurseInterval: 3.1
+      EnergyOnDeath: 5
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -8594515011827703002, guid: a0891818ba40843dfb21b6b17f5f0d1a, type: 3}
+      VisualPrefab: {fileID: 4168630963139344492, guid: 3475f49b910bb4f05845d65f0c72821c, type: 3}
+    - Title: "\u0410\u0440\u0431\u0430\u043B\u0435\u0442\u0447\u0438\u043A"
+      Role: 0
+      Health: 20
+      Damage: 4
+      Speed: 0.08
+      Interval: 1.05
+      Range: 0.22
+      Armor: 0
+      CurseInterval: 0
+      EnergyOnDeath: 4
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -3085747607584028519, guid: f81b10c18b06147ebb0b4483e39902c8, type: 3}
+      VisualPrefab: {fileID: 4702540767463934453, guid: b083de950560d4965948c6d5977e0018, type: 3}
+    - Title: "\u041A\u0440\u0435\u043F\u043E\u0441\u0442\u043D\u043E\u0439 \u0441\u0442\u0440\u0430\u0436"
+      Role: 0
+      Health: 20
+      Damage: 4
+      Speed: 0.1
+      Interval: 1.05
+      Range: 0.065
+      Armor: 1
+      CurseInterval: 0
+      EnergyOnDeath: 4
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -3085747607584028519, guid: f81b10c18b06147ebb0b4483e39902c8, type: 3}
+      VisualPrefab: {fileID: 4702540767463934453, guid: b083de950560d4965948c6d5977e0018, type: 3}
+  - Title: "\u0422\u0440\u043E\u043D\u043D\u044B\u0439 \u0437\u0430\u043B"
+    Enemies:
+    - Title: "\u041F\u0430\u043B\u0430\u0434\u0438\u043D \u043A\u0440\u0435\u043F\u043E\u0441\u0442\u0438"
+      Role: 0
+      Health: 104
+      Damage: 5
+      Speed: 0.067
+      Interval: 1.05
+      Range: 0.15
+      Armor: 1
+      CurseInterval: 3.2
+      EnergyOnDeath: 15
+      SummonSurcharge: 2
+      EnrageThreshold: 0.5
+      EnrageDamageBonus: 2
+      Splash: 0
+      Sprite: {fileID: -8594515011827703002, guid: a0891818ba40843dfb21b6b17f5f0d1a, type: 3}
+      VisualPrefab: {fileID: 4168630963139344492, guid: 3475f49b910bb4f05845d65f0c72821c, type: 3}
+    - Title: "\u041A\u043E\u0440\u043E\u043B\u0435\u0432\u0441\u043A\u0438\u0439
+        \u0441\u0442\u0440\u0430\u0436"
+      Role: 0
+      Health: 26
+      Damage: 4
+      Speed: 0.1
+      Interval: 1.05
+      Range: 0.065
+      Armor: 1
+      CurseInterval: 0
+      EnergyOnDeath: 5
+      SummonSurcharge: 0
+      EnrageThreshold: 0
+      EnrageDamageBonus: 0
+      Splash: 0
+      Sprite: {fileID: -3085747607584028519, guid: f81b10c18b06147ebb0b4483e39902c8, type: 3}
+      VisualPrefab: {fileID: 4702540767463934453, guid: b083de950560d4965948c6d5977e0018, type: 3}

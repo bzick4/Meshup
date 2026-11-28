@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: ecaa1223a26984a2fb448c17e94c9d19
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -741226245844950618
+    second: CarrierBoss_0
+  - first:
+      213: 7417735130105132618
+    second: CarrierBoss_1
+  - first:
+      213: 3776567623724741119
+    second: CarrierBoss_2
+  - first:
+      213: -7652775112528070026
+    second: CarrierBoss_3
+  - first:
+      213: -3130832032929785640
+    second: CarrierBoss_4
+  - first:
+      213: 555125986233655178
+    second: CarrierBoss_5
+  - first:
+      213: -4547709221966708071
+    second: CarrierBoss_6
+  - first:
+      213: -2469549537735445876
+    second: CarrierBoss_7
+  - first:
+      213: -1784335676494112990
+    second: CarrierBoss_8
+  - first:
+      213: 3982056814806556005
+    second: CarrierBoss_9
+  - first:
+      213: 2963858006558823487
+    second: CarrierBoss_10
+  - first:
+      213: -5724395255951371791
+    second: CarrierBoss_11
+  - first:
+      213: -4446234652232802098
+    second: CarrierBoss_12
+  - first:
+      213: -2972624488073221692
+    second: CarrierBoss_13
+  - first:
+      213: 7313889642692117993
+    second: CarrierBoss_14
+  - first:
+      213: 4734635941107550495
+    second: CarrierBoss_15
+  - first:
+      213: 3413929070722834421
+    second: CarrierBoss_16
+  - first:
+      213: 1538534035752104706
+    second: CarrierBoss_17
+  - first:
+      213: -4574911512534537987
+    second: CarrierBoss_18
+  - first:
+      213: 3056929240672343183
+    second: CarrierBoss_19
+  - first:
+      213: -7290792250176355829
+    second: CarrierBoss_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CarrierBoss_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1299
+        height: 1199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1273618a2a6b5f0800000000000000
+      internalID: -741226245844950618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_1
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 831
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a463adbccc611f660800000000000000
+      internalID: 7417735130105132618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1ba52ae30196430800000000000000
+      internalID: 3776567623724741119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_3
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 783
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a70dfc491ebc590800000000000000
+      internalID: -7652775112528070026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_4
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 760
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d85ec99adc0d84d0800000000000000
+      internalID: -3130832032929785640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_5
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 732
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f9b0fa42434b700800000000000000
+      internalID: 555125986233655178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_6
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 730
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99208e2be8a43e0c0800000000000000
+      internalID: -4547709221966708071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 467
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c827c0897c56abdd0800000000000000
+      internalID: -2469549537735445876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 471
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2271382f724cc37e0800000000000000
+      internalID: -1784335676494112990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 386
+        width: 5
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dd7f1439b134730800000000000000
+      internalID: 3982056814806556005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 396
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34d2ad572db12920800000000000000
+      internalID: 2963858006558823487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_11
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 434
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1561708dcde80b0800000000000000
+      internalID: -5724395255951371791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_12
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 405
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0a1a5142dcb42c0800000000000000
+      internalID: -4446234652232802098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 346
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9a4c917cd1fb6d0800000000000000
+      internalID: -2972624488073221692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 89
+        width: 6
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5821f11e7208560800000000000000
+      internalID: 7313889642692117993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_15
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 82
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f194382ad4ec4b140800000000000000
+      internalID: 4734635941107550495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_16
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 27
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff50dce666b06f20800000000000000
+      internalID: 3413929070722834421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_17
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 15
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2033ad3dd88f95510800000000000000
+      internalID: 1538534035752104706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_18
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 19
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8a880e736a280c0800000000000000
+      internalID: -4574911512534537987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_19
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8497c5b2f46c6a20800000000000000
+      internalID: 3056929240672343183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrierBoss_20
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 27
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b024115a317e1da90800000000000000
+      internalID: -7290792250176355829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CarrierBoss_0: -741226245844950618
+      CarrierBoss_1: 7417735130105132618
+      CarrierBoss_10: 2963858006558823487
+      CarrierBoss_11: -5724395255951371791
+      CarrierBoss_12: -4446234652232802098
+      CarrierBoss_13: -2972624488073221692
+      CarrierBoss_14: 7313889642692117993
+      CarrierBoss_15: 4734635941107550495
+      CarrierBoss_16: 3413929070722834421
+      CarrierBoss_17: 1538534035752104706
+      CarrierBoss_18: -4574911512534537987
+      CarrierBoss_19: 3056929240672343183
+      CarrierBoss_2: 3776567623724741119
+      CarrierBoss_20: -7290792250176355829
+      CarrierBoss_3: -7652775112528070026
+      CarrierBoss_4: -3130832032929785640
+      CarrierBoss_5: 555125986233655178
+      CarrierBoss_6: -4547709221966708071
+      CarrierBoss_7: -2469549537735445876
+      CarrierBoss_8: -1784335676494112990
+      CarrierBoss_9: 3982056814806556005
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

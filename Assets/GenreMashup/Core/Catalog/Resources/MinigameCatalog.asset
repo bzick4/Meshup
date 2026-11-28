@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a2526fc84a8343ab97fd3ba20b90846, type: 3}
+  m_Name: MinigameCatalog
+  m_EditorClassIdentifier: GenreMashup.Core::GenreMashup.Core.MinigameCatalog
+  Title: GENRE MASHUP
+  Games:
+  - {fileID: 11400000, guid: 8a7eeb443a6ca4c40bbfd045886facb9, type: 2}
+  - {fileID: 11400000, guid: 3ea4a5784ad8d4420bf328b0217303b5, type: 2}
+  - {fileID: 11400000, guid: 7b5fdd60f1177449195aba414d023e52, type: 2}
+  - {fileID: 11400000, guid: c58f51db2006c400fbcbb18ae6d7d9d1, type: 2}

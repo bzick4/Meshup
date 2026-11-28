@@ -1,0 +1,1 @@
+{"name":"GenreMashup.Editor","rootNamespace":"GenreMashup.Editor","references":["GenreMashup.Core","GenreMashup.SoulMerge","Unity.InputSystem","UnityEngine.UI","GenreMashup.SnakeSurvivor"],"includePlatforms":["Editor"]}

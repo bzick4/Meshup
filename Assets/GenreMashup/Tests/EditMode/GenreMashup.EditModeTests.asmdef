@@ -1,0 +1,1 @@
+{"name":"GenreMashup.EditModeTests","references":["GenreMashup.Core","GenreMashup.SoulMerge","UnityEngine.UI","GenreMashup.SnakeSurvivor"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"]}

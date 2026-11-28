@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4a43ec2891864bdbb9801b680fd6ce0, type: 3}
+  m_Name: Definition
+  m_EditorClassIdentifier: GenreMashup.Core::GenreMashup.Core.MinigameDefinition
+  Id: snake-survivor
+  Title: Snake Survivor
+  Subtitle: "\u0417\u043C\u0435\u0439\u043A\u0430 \u0438 \u0432\u044B\u0436\u0438\u0432\u0430\u043D\u0438\u0435"
+  Description: "\u0421\u043E\u0431\u0438\u0440\u0430\u0439\u0442\u0435 \u043F\u0440\u0438\u043F\u0430\u0441\u044B
+    \u0437\u043C\u0435\u0439\u043A\u043E\u0439, \u0447\u0442\u043E\u0431\u044B \u0432\u044B\u0436\u0438\u0432\u0448\u0438\u0439
+    \u043C\u043E\u0433 \u043E\u0442\u0431\u0438\u0442\u044C\u0441\u044F \u043E\u0442
+    \u0437\u043E\u043C\u0431\u0438. \u041F\u0440\u043E\u0434\u0435\u0440\u0436\u0438\u0442\u0435\u0441\u044C
+    \u0434\u043E \u044D\u0432\u0430\u043A\u0443\u0430\u0446\u0438\u0438."
+  Tutorial: "\u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u0432\u043F\u0440\u0430\u0432\u043E,
+    \u0447\u0442\u043E\u0431\u044B \u0432\u0437\u044F\u0442\u044C \u043F\u0435\u0440\u0432\u044B\u0439
+    \u044F\u0449\u0438\u043A. \u0413\u0435\u0440\u043E\u0439 \u0441\u0442\u0440\u0435\u043B\u044F\u0435\u0442
+    \u0430\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0447\u0435\u0441\u043A\u0438.
+    \u0424\u0438\u043E\u043B\u0435\u0442\u043E\u0432\u044B\u0435 \u043A\u043B\u0435\u0442\u043A\u0438
+    \u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E \u0437\u0430\u043A\u0440\u044B\u0442\u044B."
+  Scene: SnakeSurvivor
+  Icon: {fileID: -6016667395282493728, guid: 54b7f8cbe38724ff3bb3fb5cf15c63d4, type: 3}
+  Preview: {fileID: 5758184516549307880, guid: 360244cbe39c24674b79c621037d11e8, type: 3}
+  Accent: {r: 0.44, g: 0.85, b: 0.6, a: 1}
+  Layout: {fileID: 11400000, guid: ff7c2be19d10147fa95e7344997c1785, type: 2}
+  Levels:
+  - {fileID: 11400000, guid: c0b99c30e05ad403bb99ccd0a3a65b14, type: 2}
+  - {fileID: 11400000, guid: 737d2d0896720440fb75f096bb0f465e, type: 2}
+  - {fileID: 11400000, guid: c0e163bbd47e241e7afea4f221eaf9b2, type: 2}
+  - {fileID: 11400000, guid: 44458be065c0847a29d426918d3416e7, type: 2}
+  - {fileID: 11400000, guid: 8b8a692e73c024ecd8b50e644b8e95ea, type: 2}
+  TutorialLevel: {fileID: 11400000, guid: c0b99c30e05ad403bb99ccd0a3a65b14, type: 2}
+  Available: 1
+  Currency: "\u0414\u0435\u0442\u0430\u043B\u0438"
+  VitalityUpgradeName: "\u0417\u0434\u043E\u0440\u043E\u0432\u044C\u0435 \u0432\u044B\u0436\u0438\u0432\u0448\u0435\u0433\u043E"
+  PowerUpgradeName: "\u0423\u0440\u043E\u043D \u043F\u0438\u0441\u0442\u043E\u043B\u0435\u0442\u0430"
