@@ -208,6 +208,119 @@ namespace GenreMashup.Tests
         }
 
         [UnityTest]
+        public IEnumerator FoolsBladeTutorialOpensAndAcceptsALegalCard()
+        {
+            Flow.Get(storage: new TestStorage());
+            SceneManager.LoadScene("Bootstrap");
+            yield return null;
+            yield return WaitForScene("MainMenu");
+            Press("Fool’s Blade");
+            Press("Открыть игру");
+            Press("Обучение");
+            yield return WaitForScene("FoolsBlade");
+            AssertDisplayCamera();
+            var screen = Object.FindFirstObjectByType<GameScreen>();
+            var session = typeof(GameScreen).GetProperty("Session", BindingFlags.Instance | BindingFlags.NonPublic);
+            var duel = session.GetValue(screen);
+            var modelType = duel.GetType();
+            var attacker = modelType.GetField("_attacker", BindingFlags.Instance | BindingFlags.NonPublic);
+            attacker.SetValue(duel, 0);
+            screen.GetType().GetMethod("Refresh", BindingFlags.Instance | BindingFlags.NonPublic).Invoke(screen, null);
+            var arena = GameObject.Find("Арена поединка").transform;
+            var playerHealth = GameObject.Find("Плашка · Сокол").GetComponentsInChildren<TMP_Text>();
+            Assert.That(playerHealth.Select(label => label.text), Does.Contain("Сокол").And.Contain("32/32 ОЗ"));
+            var knight = arena.Find("Сокол").GetComponent<Image>();
+            var rival = arena.Find("Багряный рыцарь").GetComponent<Image>();
+            Assert.That(knight.sprite.texture.name, Is.EqualTo("Idle"));
+            Assert.That(rival.sprite.texture.name, Is.EqualTo("Idle"));
+            Assert.That(knight.sprite.rect.height, Is.EqualTo(86));
+            var playerSheet = knight.sprite.texture;
+            var openingFrame = knight.sprite;
+            var openingPosition = knight.rectTransform.anchorMin;
+            var openingScale = knight.rectTransform.localScale;
+            yield return new WaitForSecondsRealtime(.2f);
+            Assert.That(knight.sprite, Is.Not.EqualTo(openingFrame));
+            Assert.That(knight.rectTransform.anchorMin, Is.EqualTo(openingPosition));
+            Assert.That(knight.rectTransform.localScale, Is.EqualTo(openingScale));
+            Assert.That(knight.rectTransform.localRotation, Is.EqualTo(Quaternion.identity));
+            var hand = GameObject.Find("Ваши карты");
+            Assert.That(hand, Is.Not.Null);
+            var cards = hand.GetComponentsInChildren<Button>();
+            Assert.That(cards.Length, Is.EqualTo(6));
+            var table = GameObject.Find("Карточный стол");
+            Assert.That(table, Is.Not.Null);
+            Assert.That(GameObject.Find("Козырная карта").GetComponentsInChildren<TMP_Text>().Length, Is.EqualTo(3));
+            foreach (var button in cards)
+            {
+                var labels = button.GetComponentsInChildren<TMP_Text>();
+                Assert.That(labels.Count(label => label.name == "Номинал и масть" && label.text.Contains("\n")), Is.EqualTo(2));
+                Assert.That(labels.Single(label => label.name == "Масть").text, Does.Match("^[♠♣♥♦]$"));
+                Assert.That(button.image.color.a, Is.EqualTo(1));
+            }
+            var playableHand = hand.GetComponentsInChildren<Button>();
+            var playable = playableHand.FirstOrDefault(card => card.interactable);
+            Assert.That(playable, Is.Not.Null);
+            var priorFrame = knight.sprite;
+            playable.onClick.Invoke();
+            Assert.That(knight.sprite, Is.EqualTo(priorFrame));
+            Assert.That(table.GetComponentsInChildren<Image>().Any(image => image.name == "Карта на столе"), Is.True);
+            Assert.That(hand.GetComponentsInChildren<Button>().Length, Is.EqualTo(playableHand.Length - 1));
+            Assert.That(Object.FindObjectsByType<TMP_Text>(FindObjectsSortMode.None)
+                .Any(label => label.text.StartsWith("Вы ·")), Is.True);
+
+            yield return new WaitForSecondsRealtime(.08f);
+            Assert.That(new[] { "Idle", "Guard" }, Has.Member(knight.sprite.texture.name));
+            yield return new WaitForSecondsRealtime(.60f);
+            Assert.That(knight.sprite.texture, Is.EqualTo(playerSheet));
+
+            var enemySheets = new HashSet<Texture2D> { rival.sprite.texture };
+            var game = Flow.Current.Game;
+            var progress = Flow.Current.Save.LoadProgress(game.Id);
+            var names = new[] { "Рыцарь Ворон", "Самурай", "Ниндзя", "Огненный маг", "Самурай-лучник",
+                "Командир самураев", "Куноити", "Ниндзя-разведчик", "Маг молний", "Странствующий маг" };
+            var frameWidths = new[] { 128, 128, 96, 128, 128, 128, 128, 96, 128, 128 };
+            Assert.That(game.Levels.Length, Is.EqualTo(names.Length + 1));
+            for (int i = 0; i < names.Length; i++)
+            {
+                progress.Award(game.Levels[i], 1, 0, false);
+                Flow.Current.Save.Save(game.Id, progress);
+                Flow.Current.Play(game, i + 1);
+                yield return null;
+                yield return WaitForScene("FoolsBlade");
+                var nextArena = GameObject.Find("Арена поединка").transform;
+                var nextKnight = nextArena.Find("Сокол").GetComponent<Image>();
+                var nextEnemy = nextArena.Find(names[i]).GetComponent<Image>();
+                Assert.That(nextKnight.sprite.texture, Is.EqualTo(playerSheet));
+                Assert.That(enemySheets.Add(nextEnemy.sprite.texture), Is.True);
+                Assert.That(nextEnemy.sprite.rect.width, Is.EqualTo(frameWidths[i]));
+            }
+
+            screen = Object.FindFirstObjectByType<GameScreen>();
+            duel = session.GetValue(screen);
+            var health = (int[])modelType.GetField("_health", BindingFlags.Instance | BindingFlags.NonPublic).GetValue(duel);
+            health[0] = 1;
+            attacker.SetValue(duel, 1);
+
+            float deadline = Time.realtimeSinceStartup + 3;
+            while (FindButton("Взять") == null && Time.realtimeSinceStartup < deadline) yield return null;
+            Press("Взять");
+            var defeatedKnight = GameObject.Find("Арена поединка").transform.Find("Сокол").GetComponent<Image>();
+            deadline = Time.realtimeSinceStartup + 7;
+            var striker = GameObject.Find("Арена поединка").transform.Find("Странствующий маг").GetComponent<Image>();
+            while (striker.sprite.texture.name == "Idle" && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(new[] { "Slash", "Heavy" }, Has.Member(striker.sprite.texture.name));
+            Assert.That(health[0], Is.EqualTo(1));
+            while (defeatedKnight.sprite.texture.name != "Hit" && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(defeatedKnight.sprite.texture.name, Is.EqualTo("Hit"));
+            while (defeatedKnight.sprite.texture.name != "Fall" && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(defeatedKnight.sprite.texture.name, Is.EqualTo("Fall"));
+            Assert.That(GameObject.Find("Поражение"), Is.Null);
+            while (GameObject.Find("Поражение") == null && Time.realtimeSinceStartup < deadline) yield return null;
+            Assert.That(GameObject.Find("Поражение"), Is.Not.Null);
+            Assert.That(defeatedKnight.sprite.rect.x, Is.EqualTo(defeatedKnight.sprite.texture.width - 128));
+        }
+
+        [UnityTest]
         public IEnumerator SnakeCatalogTutorialArenaAndRewardAreConnected()
         {
             Flow.Get(storage: new TestStorage());

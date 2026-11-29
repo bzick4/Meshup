@@ -156,16 +156,23 @@ namespace GenreMashup.Core
         {
             var card = Modal("Выбор уровня");
             var progress = App.Save.LoadProgress(_selected.Id);
-            for (int i = 0; i < _selected.Levels.Length; i++)
+            int count = _selected.Levels.Length;
+            int columns = count > 6 ? 2 : 1;
+            int rows = (count + columns - 1) / columns;
+            float rowStep = .58f / Mathf.Max(5, rows);
+            float height = Mathf.Min(.10f, rowStep * .9f);
+            for (int i = 0; i < count; i++)
             {
                 int number = i;
                 var level = _selected.Levels[i];
                 var record = progress.Record(level.Id);
                 bool unlocked = progress.IsUnlocked(_selected, i);
-                float y = .72f - i * (.58f / Mathf.Max(5, _selected.Levels.Length));
+                float y = .72f - i / columns * rowStep;
+                float x = columns == 1 ? .10f : .045f + i % columns * .46f;
+                float width = columns == 1 ? .80f : .45f;
                 var button = Ui.ButtonAt(card, $"{i + 1}. {level.Title}" +
                     (record != null ? $"   ·   Звёзды {record.Stars}/3" : unlocked ? "" : "   ·   Закрыто"),
-                    () => App.Play(_selected, number), .10f, y, .90f, y + .10f, unlocked ? _selected.Accent : null);
+                    () => App.Play(_selected, number), x, y, x + width, y + height, unlocked ? _selected.Accent : null);
                 button.interactable = unlocked;
             }
             Ui.ButtonAt(card, "Назад", GameMenu, .26f, .025f, .74f, .13f);

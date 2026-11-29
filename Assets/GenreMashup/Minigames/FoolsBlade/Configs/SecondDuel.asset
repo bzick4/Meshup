@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 9d72d61bbad945f8921bb7a7d3544516, type: 3}
+  m_Name: SecondDuel
+  m_EditorClassIdentifier: GenreMashup.FoolsBlade::GenreMashup.FoolsBlade.BladeLevel
+  Id: raven-duel
+  Title: Поединок с Вороном
+  Description: Победите второго соперника на ристалище.
+  Reward: 40
+  EnemyName: Рыцарь Ворон
+  EnemyPack: Raven
+  EnemyFrameHeight: 86
+  EnemyPivotX: 0.25
+  EnemyRanged: 0

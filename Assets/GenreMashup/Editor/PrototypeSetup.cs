@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using GenreMashup.Core;
+using GenreMashup.FoolsBlade;
 using GenreMashup.SoulMerge;
 using GenreMashup.SnakeSurvivor;
 using UnityEditor;
@@ -139,6 +140,44 @@ namespace GenreMashup.Editor
             if (index == 1)
             {
                 ConfigureSnakeSurvivor(definition, scenePath);
+                return;
+            }
+            if (index == 2)
+            {
+                var duel = Asset<BladeLevel>(folder + "/Configs/FirstDuel.asset", item =>
+                {
+                    item.Id = "first-duel";
+                    item.Title = "Первый поединок";
+                    item.Description = "Отбейте атаки Багряного рыцаря и избавьтесь от карт или победите его в поединке.";
+                    item.Reward = 35;
+                });
+                definition.Available = true;
+                definition.TutorialLevel = duel;
+                var second = Asset<BladeLevel>(folder + "/Configs/SecondDuel.asset", item =>
+                {
+                    item.Id = "raven-duel";
+                    item.Title = "Поединок с Вороном";
+                    item.Description = "Победите второго соперника на ристалище.";
+                    item.Reward = 40;
+                    item.EnemyName = "Рыцарь Ворон";
+                    item.EnemyPack = "Raven";
+                });
+                definition.Levels = new LevelDefinition[] { duel, second }
+                    .Concat(AssetDatabase.FindAssets("t:BladeLevel", new[] { folder + "/Configs" })
+                        .Select(guid => AssetDatabase.LoadAssetAtPath<BladeLevel>(AssetDatabase.GUIDToAssetPath(guid)))
+                        .Where(item => item != duel && item != second)
+                        .OrderBy(AssetDatabase.GetAssetPath, StringComparer.Ordinal))
+                    .ToArray();
+                definition.Tutorial = "Светлые карты можно сыграть. Защищайтесь старшей картой той же масти или козырем. Если отбиться нечем, нажмите «Взять».";
+                EditorUtility.SetDirty(definition);
+                var backdrop = ImportSprite(folder + "/Art/TournamentLists.png");
+                definition.Preview = backdrop;
+                Scene<FoolsBladeScreen>(scenePath, screen =>
+                {
+                    Reference(screen, "_Backdrop", backdrop);
+                    Reference(screen, "_Knight", ImportSprite(folder + "/Art/FalconKnight.png"));
+                    Reference(screen, "_Rival", ImportSprite(folder + "/Art/CrimsonKnight.png"));
+                });
                 return;
             }
             if (index != 0)

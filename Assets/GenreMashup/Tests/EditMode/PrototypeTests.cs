@@ -178,7 +178,9 @@ namespace GenreMashup.Tests
         {
             Assert.That(Catalog.Games.Length, Is.EqualTo(4));
             Assert.That(Catalog.Games.Select(game => game.Id).Distinct().Count(), Is.EqualTo(4));
-            Assert.That(Catalog.Games.Count(game => game.Available), Is.EqualTo(2));
+            Assert.That(Catalog.Games.Count(game => game.Available), Is.EqualTo(3));
+            var blade = Catalog.Games.Single(game => game.Id == "fools-blade");
+            Assert.That(blade.Available && blade.Levels.Contains(blade.TutorialLevel), Is.True);
         }
 
         [Test]

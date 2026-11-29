@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 9d72d61bbad945f8921bb7a7d3544516, type: 3}
+  m_Name: 08Kunoichi
+  m_EditorClassIdentifier: GenreMashup.FoolsBlade::GenreMashup.FoolsBlade.BladeLevel
+  Id: kunoichi
+  Title: Куноити
+  Description: Победите соперника на ристалище.
+  Reward: 70
+  EnemyName: Куноити
+  EnemyPack: Kunoichi
+  EnemyFrameHeight: 94
+  EnemyPivotX: 0.47
+  EnemyRanged: 0
+  EnemyStyle: 2
